@@ -2,25 +2,25 @@ class Drydock < Formula
   desc "What's uncommitted, unpushed, and unreleased across every repo you own"
   homepage "https://github.com/yetidevworks/drydock"
   license "MIT"
-  version "1.4.3"
+  version "1.4.4"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/yetidevworks/drydock/releases/download/v1.4.3/drydock-darwin-aarch64.tar.gz"
-      sha256 "72a16fddc1e1e8ef8e37c2b314e99a4f0e666cc9e76ebf09ea05aa5dcb8063b4"
+      url "https://github.com/yetidevworks/drydock/releases/download/v1.4.4/drydock-darwin-aarch64.tar.gz"
+      sha256 "1e87f635a40537ddf60d9010d0bc651054562b93351d8b3b4ea9acc98f3953e8"
     else
-      url "https://github.com/yetidevworks/drydock/releases/download/v1.4.3/drydock-darwin-x86_64.tar.gz"
-      sha256 "730142d6d492a8a37a80b75e95aa4638c1158b2445b64b2cb9341545e01493ba"
+      url "https://github.com/yetidevworks/drydock/releases/download/v1.4.4/drydock-darwin-x86_64.tar.gz"
+      sha256 "30a940da651bbd79ab67a2a266836631ec67c39883ff7219bec1483396a83113"
     end
   end
 
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/yetidevworks/drydock/releases/download/v1.4.3/drydock-linux-aarch64.tar.gz"
-      sha256 "ac0bd63637e24bb56fccdb6dbdd8dc2545a8c0686c64bba079689cc92f74c2a0"
+      url "https://github.com/yetidevworks/drydock/releases/download/v1.4.4/drydock-linux-aarch64.tar.gz"
+      sha256 "73b53ab0346c3c028dfecee0070d92d82e29eff67d1b62236832d08dad946adc"
     else
-      url "https://github.com/yetidevworks/drydock/releases/download/v1.4.3/drydock-linux-x86_64.tar.gz"
-      sha256 "ef72198d49a3c02937881f4859cd3eff7ad51353e9267f99ac1354e765cc9f7f"
+      url "https://github.com/yetidevworks/drydock/releases/download/v1.4.4/drydock-linux-x86_64.tar.gz"
+      sha256 "358030559d88e8d8d347ebeb5a23e4f4ab6621c76b8c1638ff5c79b3da23b4a1"
     end
   end
 
